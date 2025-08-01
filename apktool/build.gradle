@@ -35,7 +35,7 @@ android {
         applicationId "com.a4455jkjh.apktool"
         minSdk 14
         //noinspection ExpiredTargetSdkVersion
-        targetSdk 28
+        targetSdk 34
         versionCode 1903280240
         versionName "2.4.0-190328"
         // Enable multidex. (Fix D8 dex file # methods: 71610 > 65536)
